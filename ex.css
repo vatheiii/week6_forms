@@ -1,0 +1,85 @@
+body {
+    background: #d9e9ef;
+    font-family: Arial;
+}
+
+.box {
+    width: 350px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    color: teal;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.radio-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.check-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.check-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.income-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.income-group input[type="range"] {
+    width: 95%;     
+}
+
+#incomeValue {
+    font-weight: bold;
+    color: teal;
+}
+.file-group {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #15c79b;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
